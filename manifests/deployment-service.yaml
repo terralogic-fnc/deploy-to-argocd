@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: boardgame
-          image: gkamalakar1006/boardgames:1054ff
+          image: gkamalakar1006/boardgames:13d402
           imagePullPolicy: Always
           ports:
             - containerPort: 8080
